@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4b0082">
+  <meta name="description" content="Rekan Kampus — cari partner lomba lintas jurusan dan kampus tanpa drama.">
+  <title>Rekan Kampus — Cari Partner Lomba Tanpa Drama</title>
+  <link rel="icon" href="./assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#/landing" aria-label="Rekan Kampus, beranda">
+        <img src="./assets/logo.webp" alt="Logo Rekan Kampus" width="44" height="44">
+        <span>Rekan <b>Kampus</b></span>
+      </a>
+      <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-action="toggle-menu">☰ <span class="sr-only">Buka navigasi</span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigasi utama">
+        <a href="#/explore" data-nav="explore">Eksplorasi Tim</a>
+        <a href="#/contests" data-nav="contests">Cari Lomba</a>
+        <a href="#/members" data-nav="members">Telusuri Anggota</a>
+        <a href="#/profile" data-nav="profile">Paket Pro <span class="pro-mini">PRO</span></a>
+      </nav>
+      <div class="nav-actions">
+        <div class="level-switch" role="group" aria-label="Jenjang pendidikan">
+          <button type="button" data-level="Universitas" class="active" aria-pressed="true">Universitas</button>
+          <button type="button" data-level="SMA" aria-pressed="false">SMA</button>
+          <button type="button" data-level="SMP" aria-pressed="false">SMP</button>
+        </div>
+        <div id="auth-actions" class="auth-actions">
+          <button class="btn btn-outline btn-small" type="button" data-action="login">Masuk</button>
+          <button class="btn btn-primary btn-small" type="button" data-route="onboard">Daftar</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="app" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><img src="./assets/logo.webp" alt="" width="34" height="34"><strong>Rekan Kampus</strong></div>
+      <p>Cari Partner Lomba Lintas Jurusan dan Kampus Tanpa Drama.</p>
+      <small>Prototype frontend · Data dan interaksi tersimpan lokal di browser.</small>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
